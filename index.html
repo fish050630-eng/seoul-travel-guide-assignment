@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>서울 여행 가이드｜首尔旅游指南</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header and hero section -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="hero-badge">유학생을 위한 핵심 가이드｜留学生专属实用指南</p>
+      <h1 class="hero-title">서울 여행 가이드｜首尔旅游指南</h1>
+      <p class="hero-subtitle">
+        <span class="lang-ko">처음 서울에 온 유학생도 부담 없이 둘러볼 수 있는 필수 명소, 교통, 생활 팁을 한눈에 정리했습니다.</span>
+        <span class="lang-zh">为初到首尔的留学生整理的必去景点、交通出行与实用生活贴士，一页轻松掌握。</span>
+      </p>
+
+      <!-- Section jump navigation -->
+      <nav class="quick-nav" aria-label="페이지 바로가기｜页面导航">
+        <a href="#places-section" class="nav-pill">추천 장소｜推荐景点</a>
+        <a href="#transport-section" class="nav-pill">교통 안내｜交通指南</a>
+        <a href="#precautions-section" class="nav-pill">여행 유의사항｜旅行注意事项</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Section 1: Recommended places with interactive tabs -->
+    <section id="places-section" class="section-block" aria-labelledby="places-heading">
+      <div class="section-header">
+        <h2 id="places-heading" class="section-title">추천 장소｜推荐景点</h2>
+        <p class="section-desc">
+          <span class="lang-ko">아래 장소 탭을 클릭해 소개, 추천 음식, 여행 팁을 확인해 보세요.</span>
+          <span class="lang-zh">点击下方景点标签，切换查看景点介绍、推荐美食与实用贴士。</span>
+        </p>
+      </div>
+
+      <!-- Place selector tabs -->
+      <div
+        id="place-tabs"
+        class="tab-list"
+        role="tablist"
+        aria-label="서울 추천 장소 목록｜首尔推荐景点列表"
+      ></div>
+
+      <!-- Dynamic place content panel -->
+      <article
+        id="place-panel"
+        class="place-card"
+        role="tabpanel"
+        tabindex="0"
+        aria-live="polite"
+      ></article>
+    </section>
+
+    <!-- Section 2: Transportation guide -->
+    <section id="transport-section" class="section-block" aria-labelledby="transport-heading">
+      <div class="section-header">
+        <h2 id="transport-heading" class="section-title">교통 안내｜交通指南</h2>
+        <p class="section-desc">
+          <span class="lang-ko">대중교통만 잘 이용해도 서울 대부분의 명소를 빠르고 저렴하게 이동할 수 있습니다.</span>
+          <span class="lang-zh">善用公共交通，就能快速且经济实惠地前往首尔绝大部分景点。</span>
+        </p>
+      </div>
+
+      <div class="card-grid two-col">
+        <!-- Subway card -->
+        <article class="info-card">
+          <div class="info-card-top">
+            <span class="info-tag">지하철｜地铁</span>
+            <h3 class="info-card-title">서울 지하철 이용 팁｜首尔地铁乘车指南</h3>
+          </div>
+          <ul class="bilingual-list">
+            <li>
+              <p class="ko-text">노선별 색상과 역 번호가 잘 표기되어 있어 처음 방문해도 찾기 쉽습니다.</p>
+              <p class="zh-text">各条线路颜色与车站编号标识清晰，初次来访也能轻松辨认。</p>
+            </li>
+            <li>
+              <p class="ko-text">운행 시간은 보통 05:30~24:00경이며, 막차 시간은 노선·요일마다 다릅니다.</p>
+              <p class="zh-text">运营时间通常约为 05:30 至 24:00，末班车时间因线路和星期而异。</p>
+            </li>
+            <li>
+              <p class="ko-text">하차 후 30분 이내 버스 환승 시 교통카드 기준 무료/할인 환승이 적용됩니다.</p>
+              <p class="zh-text">刷交通卡出站后 30 分钟内换乘公交车，可享受免费或优惠换乘。</p>
+            </li>
+            <li>
+              <p class="ko-text">출퇴근 시간(08:00~09:00, 18:00~19:00)은 매우 혼잡하니 가능하면 피해 이동하세요.</p>
+              <p class="zh-text">早晚高峰（08:00–09:00、18:00–19:00）车厢较拥挤，建议错峰出行。</p>
+            </li>
+          </ul>
+        </article>
+
+        <!-- T-money card -->
+        <article class="info-card">
+          <div class="info-card-top">
+            <span class="info-tag">T-money 카드｜T-money 交通卡</span>
+            <h3 class="info-card-title">구매·충전·사용 방법｜购买·充值·使用方法</h3>
+          </div>
+          <ul class="bilingual-list">
+            <li>
+              <p class="ko-text">CU, GS25, 세븐일레븐 등 편의점이나 지하철역 무인발매기에서 구매할 수 있습니다.</p>
+              <p class="zh-text">可在 CU、GS25、7-Eleven 等便利店或地铁站自助售卡机购买。</p>
+            </li>
+            <li>
+              <p class="ko-text">카드 충전은 주로 현금(원화)으로 진행되므로 소액 현금을 준비해 두는 것이 좋습니다.</p>
+              <p class="zh-text">交通卡充值通常需要使用韩元现金，建议随身准备适量小额纸币。</p>
+            </li>
+            <li>
+              <p class="ko-text">지하철과 버스 모두 승차·하차 시 단말기에 카드를 반드시 태그해야 추가 요금을 막을 수 있습니다.</p>
+              <p class="zh-text">乘坐地铁和公交时，上下车均需刷卡，避免下车未刷卡导致多扣费用。</p>
+            </li>
+            <li>
+              <p class="ko-text">장기 체류 유학생이라면 무제한 정기권인 ‘기후동행카드’ 이용도 비교해 보세요.</p>
+              <p class="zh-text">若在首尔长期留学，也可对比办理无限次乘车的“气候同行卡（Climate Card）”。</p>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Travel precautions -->
+    <section id="precautions-section" class="section-block" aria-labelledby="precautions-heading">
+      <div class="section-header">
+        <h2 id="precautions-heading" class="section-title">여행 유의사항｜旅行注意事项</h2>
+        <p class="section-desc">
+          <span class="lang-ko">유학생이 서울 여행과 일상을 함께 준비할 때 꼭 알아두면 좋은 기본 수칙입니다.</span>
+          <span class="lang-zh">留学生在首尔游玩与日常出行时非常实用的基本注意事项。</span>
+        </p>
+      </div>
+
+      <div class="card-grid two-col">
+        <article class="precaution-card">
+          <h3 class="precaution-title">지도 및 번역 앱｜地图与翻译软件</h3>
+          <p class="ko-text">
+            한국에서는 구글 지도 도보 길찾기가 제한적이므로 <strong>네이버 지도</strong> 또는 <strong>카카오맵</strong>을 설치하세요. 메뉴 번역은 <strong>파파고(Papago)</strong>가 정확합니다.
+          </p>
+          <p class="zh-text">
+            在韩国使用 Google 地图步行导航受限，建议提前下载 <strong>Naver Map</strong> 或 <strong>KakaoMap</strong>；菜单翻译推荐使用 <strong>Papago</strong>。
+          </p>
+        </article>
+
+        <article class="precaution-card">
+          <h3 class="precaution-title">결제 수단 및 현금｜支付方式与现金</h3>
+          <p class="ko-text">
+            대부분의 식당과 카페는 카드 결제가 가능하지만, 길거리 노점·전통시장·교통카드 충전을 위해 1~3만 원 정도의 현금을 챙기는 것이 안전합니다.
+          </p>
+          <p class="zh-text">
+            大部分餐厅和咖啡店都支持刷卡，但街头摊位、传统市场及交通卡充值常需现金，建议备好 1–3 万韩元现金。
+          </p>
+        </article>
+
+        <article class="precaution-card">
+          <h3 class="precaution-title">대중교통 예절 및 쓰레기｜乘车礼仪与垃圾处理</h3>
+          <p class="ko-text">
+            지하철 양 끝 노약자석은 비워 두고, 통화는 조용히 해 주세요. 거리에 공공 쓰레기통이 적으니 작은 쓰레기봉투를 챙기면 편리합니다.
+          </p>
+          <p class="zh-text">
+            请勿占用地铁车厢两端的老弱病残孕专座，车内通话保持轻声；街头公共垃圾桶较少，建议自备小垃圾袋。
+          </p>
+        </article>
+
+        <article class="precaution-card">
+          <h3 class="precaution-title">긴급 연락처 및 생활 팁｜紧急联络与生活贴士</h3>
+          <p class="ko-text">
+            경찰 신고 <strong>112</strong>, 화재·응급 <strong>119</strong>, 관광 통역 안내 <strong>1330</strong>(중국어 지원)을 기억해 두세요. 24시간 편의점이 많아 심야에도 생필품 구매가 쉽습니다.
+          </p>
+          <p class="zh-text">
+            请记住报警 <strong>112</strong>、急救火警 <strong>119</strong>、韩国旅游咨询热线 <strong>1330</strong>（支持中文）。市内 24 小时便利店众多，深夜采购也很方便。
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="ko-text">즐겁고 안전한 서울 여행과 유학 생활을 응원합니다.</p>
+      <p class="zh-text">祝你在首尔拥有愉快、充实又安全的旅行与留学生活。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
